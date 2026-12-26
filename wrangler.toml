@@ -1,13 +1,18 @@
 name = "chen-sub"
 main = "_worker.js"
-compatibility_date = "2025-09-01"
+compatibility_date = "2024-11-06"
 workers_dev = true
 keep_vars = true
-compatibility_flags = ["nodejs_compat"]
-
-[observability]
-enabled = true
+compatibility_flags = []
 
 [[kv_namespaces]]
 binding = "KV"
 id = "8dc0937de3634bcc8d798c3a5b2f73ca"
+
+
+
+
+
+
+
+
